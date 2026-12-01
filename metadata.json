@@ -1,0 +1,6 @@
+{
+  "name": "Gladstone Properties Limited",
+  "description": "Gladstone Properties Limited - Premier real estate developer showcasing luxury condos, waterfront villas, commercial developments, and rentals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
